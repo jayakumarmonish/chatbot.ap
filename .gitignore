@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# Model cache and large model files
+.cache/
+huggingface_cache/
+*.safetensors
+*.bin
+
+# VS Code
+.vscode/
